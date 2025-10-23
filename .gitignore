@@ -1,0 +1,56 @@
+.vscode/*
+*.vcxproj*
+*.sln
+*.suo
+*.user
+
+# Временные директории компиляторов и сборки
+Build/
+Intermediates/
+DerivedDataCache/
+Intermediate/
+.vs
+vs/
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Директории сохранения и конфигурации Unreal Engine
+
+Engine/Saved/*
+Game/Saved/*
+
+# Архивы, исполняемые файлы и временные файлы Windows
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.obj
+*.iobj
+*.ipdb
+*.lib
+*.exp
+*.tmp
+*.bak
+*.log
+*.swp
+*.ds_store
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.local
+
+# Кэшированные файлы редактора
+AssetRegistry.bin
+ShaderCache/
+
+# Другие часто встречающиеся исключения
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.so
+*.dylib
+*.a
+*.bundle
